@@ -40,7 +40,7 @@
             "open_issues": 0,
             "owner": "ehmicky",
             "repo": "cross-platform-node-guide",
-            "stars": 1420,
+            "stars": 1419,
             "topics": [
               "api",
               "cli",
@@ -132,7 +132,7 @@
                 "open_issues": 357,
                 "owner": "nvm-sh",
                 "repo": "nvm",
-                "stars": 96339,
+                "stars": 96247,
                 "topics": [
                   "bash",
                   "install",
@@ -167,7 +167,7 @@
                 "open_issues": 1,
                 "owner": "nvm-windows",
                 "repo": "nvm",
-                "stars": 48275,
+                "stars": 48274,
                 "topics": [
                   "install",
                   "node",
@@ -287,7 +287,7 @@
                 "open_issues": 89,
                 "owner": "tporadowski",
                 "repo": "redis",
-                "stars": 10295,
+                "stars": 10294,
                 "topics": [
                   "redis",
                   "redis-for-windows",
@@ -325,11 +325,11 @@
                 "id": 17677611,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-24T16:58:59Z",
+                "last_commit": "2026-11-28T09:58:46Z",
                 "open_issues": 12,
                 "owner": "sebhildebrandt",
                 "repo": "systeminformation",
-                "stars": 3146,
+                "stars": 3147,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:33:09.477Z"
@@ -350,7 +350,7 @@
                 "open_issues": 0,
                 "owner": "sindresorhus",
                 "repo": "is-wsl",
-                "stars": 199,
+                "stars": 200,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:33:09.477Z"
@@ -371,7 +371,7 @@
                 "open_issues": 0,
                 "owner": "sindresorhus",
                 "repo": "os-name",
-                "stars": 149,
+                "stars": 150,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:33:09.477Z"
@@ -456,7 +456,7 @@
                 "open_issues": 131,
                 "owner": "shelljs",
                 "repo": "shelljs",
-                "stars": 14397,
+                "stars": 14398,
                 "topics": [
                   "bash",
                   "javascript",
@@ -485,7 +485,7 @@
                 "open_issues": 1,
                 "owner": "sindresorhus",
                 "repo": "execa",
-                "stars": 7684,
+                "stars": 7690,
                 "topics": [
                   "binary",
                   "child-process",
@@ -561,11 +561,11 @@
                 "id": 21335844,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-01T16:29:56Z",
-                "open_issues": 26,
+                "last_commit": "2026-11-28T21:14:24Z",
+                "open_issues": 21,
                 "owner": "moxystudio",
                 "repo": "node-cross-spawn",
-                "stars": 1174,
+                "stars": 1176,
                 "topics": [
                   "cmd",
                   "cross-platform",
@@ -594,7 +594,7 @@
                 "open_issues": 1,
                 "owner": "sindresorhus",
                 "repo": "log-symbols",
-                "stars": 772,
+                "stars": 773,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:33:09.477Z"
@@ -693,7 +693,7 @@
                 "open_issues": 1,
                 "owner": "kentcdodds",
                 "repo": "cross-env",
-                "stars": 6518,
+                "stars": 6519,
                 "topics": [
                   "cross-env",
                   "cross-platform",
@@ -722,7 +722,7 @@
                 "open_issues": 9,
                 "owner": "npm",
                 "repo": "node-which",
-                "stars": 356,
+                "stars": 358,
                 "topics": [
                   "npm-cli"
                 ]
@@ -836,7 +836,7 @@
                 "open_issues": 14,
                 "owner": "paulmillr",
                 "repo": "chokidar",
-                "stars": 12276,
+                "stars": 12278,
                 "topics": [
                   "chokidar",
                   "filesystem",
@@ -864,7 +864,7 @@
                 "open_issues": 19,
                 "owner": "jprichardson",
                 "repo": "node-fs-extra",
-                "stars": 9591,
+                "stars": 9592,
                 "topics": [
                   "copy",
                   "delete",
@@ -893,7 +893,7 @@
                 "open_issues": 9,
                 "owner": "isaacs",
                 "repo": "rimraf",
-                "stars": 5860,
+                "stars": 5861,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:33:09.477Z"
@@ -914,7 +914,7 @@
                 "open_issues": 50,
                 "owner": "isaacs",
                 "repo": "node-graceful-fs",
-                "stars": 1301,
+                "stars": 1302,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:33:09.477Z"
@@ -935,7 +935,7 @@
                 "open_issues": 0,
                 "owner": "sindresorhus",
                 "repo": "make-dir",
-                "stars": 482,
+                "stars": 483,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:33:09.477Z"
@@ -977,7 +977,7 @@
                 "open_issues": 2,
                 "owner": "paulmillr",
                 "repo": "readdirp",
-                "stars": 420,
+                "stars": 421,
                 "topics": [
                   "bun",
                   "deno",
@@ -1127,7 +1127,7 @@
                 "open_issues": 0,
                 "owner": "ehmicky",
                 "repo": "human-signals",
-                "stars": 286,
+                "stars": 287,
                 "topics": [
                   "error-handling",
                   "es6",
@@ -1169,7 +1169,7 @@
                 "open_issues": 11,
                 "owner": "tapjs",
                 "repo": "signal-exit",
-                "stars": 202,
+                "stars": 203,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:33:09.477Z"
@@ -1342,7 +1342,7 @@
                 "open_issues": 2,
                 "owner": "sindresorhus",
                 "repo": "open",
-                "stars": 3522,
+                "stars": 3524,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:33:09.477Z"
@@ -1450,7 +1450,7 @@
             "open_issues": 0,
             "owner": "nodejs",
             "repo": "node-v0.x-archive",
-            "stars": 34255,
+            "stars": 34257,
             "topics": []
           },
           "first_seen": "2026-08-28T23:33:09.477Z"
@@ -1471,7 +1471,7 @@
             "open_issues": 0,
             "owner": "nodejs",
             "repo": "node-v0.x-archive",
-            "stars": 34255,
+            "stars": 34257,
             "topics": []
           },
           "first_seen": "2026-08-28T23:33:09.477Z"
@@ -1492,7 +1492,7 @@
             "open_issues": 22,
             "owner": "istanbuljs",
             "repo": "spawn-wrap",
-            "stars": 42,
+            "stars": 43,
             "topics": []
           },
           "first_seen": "2026-08-28T23:33:09.477Z"
@@ -1502,7 +1502,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T22:41:19.612Z",
+    "last_updated": "2026-11-28T21:43:42.166Z",
     "original_repository_info": {
       "archived": false,
       "description": ":two_men_holding_hands: A curated list of awesome developer tools for writing cross-platform Node.js code",
