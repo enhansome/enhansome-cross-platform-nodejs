@@ -128,11 +128,11 @@
                 "id": 612230,
                 "language": "Shell",
                 "license": "MIT",
-                "last_commit": "2026-11-29T05:18:56Z",
-                "open_issues": 356,
+                "last_commit": "2026-11-30T20:02:11Z",
+                "open_issues": 353,
                 "owner": "nvm-sh",
                 "repo": "nvm",
-                "stars": 96277,
+                "stars": 96311,
                 "topics": [
                   "bash",
                   "install",
@@ -167,7 +167,7 @@
                 "open_issues": 1,
                 "owner": "nvm-windows",
                 "repo": "nvm",
-                "stars": 48279,
+                "stars": 48285,
                 "topics": [
                   "install",
                   "node",
@@ -287,7 +287,7 @@
                 "open_issues": 89,
                 "owner": "tporadowski",
                 "repo": "redis",
-                "stars": 10292,
+                "stars": 10295,
                 "topics": [
                   "redis",
                   "redis-for-windows",
@@ -325,8 +325,8 @@
                 "id": 17677611,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-29T15:46:43Z",
-                "open_issues": 13,
+                "last_commit": "2026-11-30T19:29:15Z",
+                "open_issues": 12,
                 "owner": "sebhildebrandt",
                 "repo": "systeminformation",
                 "stars": 3148,
@@ -371,7 +371,7 @@
                 "open_issues": 0,
                 "owner": "sindresorhus",
                 "repo": "os-name",
-                "stars": 150,
+                "stars": 149,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:33:09.477Z"
@@ -453,7 +453,7 @@
                 "language": "JavaScript",
                 "license": "BSD-3-Clause",
                 "last_commit": "2026-10-25T23:02:23Z",
-                "open_issues": 132,
+                "open_issues": 133,
                 "owner": "shelljs",
                 "repo": "shelljs",
                 "stars": 14397,
@@ -485,7 +485,7 @@
                 "open_issues": 1,
                 "owner": "sindresorhus",
                 "repo": "execa",
-                "stars": 7692,
+                "stars": 7695,
                 "topics": [
                   "binary",
                   "child-process",
@@ -544,7 +544,7 @@
                 "open_issues": 0,
                 "owner": "sindresorhus",
                 "repo": "clipboardy",
-                "stars": 1981,
+                "stars": 1980,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:33:09.477Z"
@@ -722,7 +722,7 @@
                 "open_issues": 9,
                 "owner": "npm",
                 "repo": "node-which",
-                "stars": 358,
+                "stars": 359,
                 "topics": [
                   "npm-cli"
                 ]
@@ -832,7 +832,7 @@
                 "id": 4090287,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-06T12:02:27Z",
+                "last_commit": "2026-11-30T00:11:33Z",
                 "open_issues": 14,
                 "owner": "paulmillr",
                 "repo": "chokidar",
@@ -1312,7 +1312,7 @@
                 "open_issues": 13,
                 "owner": "mikaelbr",
                 "repo": "node-notifier",
-                "stars": 5846,
+                "stars": 5847,
                 "topics": [
                   "growl",
                   "hacktoberfest",
@@ -1502,7 +1502,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T21:45:01.356Z",
+    "last_updated": "2026-12-01T04:41:09.021Z",
     "original_repository_info": {
       "archived": false,
       "description": ":two_men_holding_hands: A curated list of awesome developer tools for writing cross-platform Node.js code",
@@ -1514,7 +1514,7 @@
       "open_issues": 1,
       "owner": "bcoe",
       "repo": "awesome-cross-platform-nodejs",
-      "stars": 1213,
+      "stars": 1214,
       "topics": [
         "awesome",
         "awesome-list"
